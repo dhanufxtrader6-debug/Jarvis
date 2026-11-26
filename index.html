@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <title>JARVIS — Personal Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-mark">J</div>
+      <div>
+        <p class="eyebrow">PERSONAL ASSISTANT</p>
+        <h1>J.A.R.V.I.S.</h1>
+      </div>
+      <span class="status"><i></i> READY</span>
+    </header>
+
+    <section class="hero">
+      <div class="orb-wrap" aria-hidden="true">
+        <div class="orb"><div class="orb-core"></div></div>
+      </div>
+      <p class="eyebrow">SYSTEM ONLINE</p>
+      <h2>How can I help you?</h2>
+      <p class="sub">Tap the microphone and speak, or type a message below.</p>
+
+      <button id="micBtn" class="mic" type="button" aria-label="Start voice recognition">
+        <span class="mic-icon">🎙</span>
+        <span id="micLabel">TAP TO SPEAK</span>
+      </button>
+      <p id="voiceSupport" class="hint">Voice recognition availability depends on your browser and connection.</p>
+    </section>
+
+    <section class="chat-card" aria-live="polite">
+      <div class="chat-head">
+        <span>CONVERSATION</span>
+        <button id="clearBtn" class="text-btn" type="button">CLEAR</button>
+      </div>
+      <div id="messages" class="messages">
+        <div class="bubble assistant">Systems online. Hello! I'm JARVIS. Try “what time is it”, “open YouTube”, or ask me for help.</div>
+      </div>
+      <form id="chatForm" class="composer">
+        <input id="userInput" type="text" placeholder="Type a command..." autocomplete="off" aria-label="Type a command">
+        <button type="submit">SEND</button>
+      </form>
+    </section>
+
+    <footer>JARVIS WEB • Runs in your browser • Microphone permission required for voice</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
